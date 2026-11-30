@@ -323,6 +323,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-FFX_Rotate_IN_Per_Word.ffx",
+    "name": "Rotate IN Per Word",
+    "category": "QuickSub-FFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Rotate_IN_Per_Word.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Rotate_IN_Per_Word.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Rotate_IN_Per_Word_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T16:58:38.041Z",
+    "github_asset_ids": [
+      813595943,
+      813595968,
+      813596016
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-FFX_Scale_IN_Typewriter.ffx",
     "name": "Scale IN Typewriter",
     "category": "QuickSub-FFX",
