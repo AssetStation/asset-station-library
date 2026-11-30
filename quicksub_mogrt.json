@@ -95,6 +95,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-Mogrt_Gradient_Text.mogrt",
+    "name": "Gradient Text",
+    "category": "QuickSub-Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Gradient_Text.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Gradient_Text.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Gradient_Text_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T08:28:53.206Z",
+    "github_asset_ids": [
+      811806023,
+      811806066,
+      811806119
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-Mogrt_Sliding_Text.mogrt",
     "name": "Sliding Text",
     "category": "QuickSub-Mogrt",
