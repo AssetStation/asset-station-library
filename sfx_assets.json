@@ -5015,6 +5015,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Ui_Granular_Soft_Pill_Pop.wav",
+    "name": "Ui Granular Soft Pill Pop",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Granular_Soft_Pill_Pop.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Granular_Soft_Pill_Pop_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T16:01:52.959Z",
+    "github_asset_ids": [
+      813391896,
+      813391955
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Ui_Granular_Spark_Pebble_Scatter.wav",
     "name": "Ui Granular Spark Pebble Scatter",
     "category": "SFX",
