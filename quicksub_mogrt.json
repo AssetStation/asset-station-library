@@ -285,6 +285,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-Mogrt_Typewriter_Subtitles.mogrt",
+    "name": "Typewriter Subtitles",
+    "category": "QuickSub-Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Typewriter_Subtitles.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Typewriter_Subtitles.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Typewriter_Subtitles_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T08:45:09.723Z",
+    "github_asset_ids": [
+      811864032,
+      811864089,
+      811864151
+    ],
+    "width": 1280,
+    "height": 720,
+    "resolution": "1280x720"
+  },
+  {
     "id": "QuickSub-Mogrt_White.mogrt",
     "name": "White",
     "category": "QuickSub-Mogrt",
