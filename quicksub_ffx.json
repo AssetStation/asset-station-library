@@ -494,6 +494,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-FFX_Squeeze_UP.ffx",
+    "name": "Squeeze UP",
+    "category": "QuickSub-FFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Squeeze_UP.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Squeeze_UP.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Squeeze_UP_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T17:02:23.181Z",
+    "github_asset_ids": [
+      813609199,
+      813609248,
+      813609285
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-FFX_Track_Out_Typewriter.ffx",
     "name": "Track Out Typewriter",
     "category": "QuickSub-FFX",
