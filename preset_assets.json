@@ -584,6 +584,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Scale_IN_Typewriter.ffx",
+    "name": "Scale IN Typewriter",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Scale_IN_Typewriter.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Scale_IN_Typewriter.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Scale_IN_Typewriter_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:07:25.748Z",
+    "github_asset_ids": [
+      812728493,
+      812728533,
+      812728598
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Slide_Left.ffx",
     "name": "Slide Left",
     "category": "FFX-Text",
