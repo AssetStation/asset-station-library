@@ -3570,6 +3570,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Ui_Minimal_Sub_Pop_Click.mp3",
+    "name": "Ui Minimal Sub Pop Click",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Minimal_Sub_Pop_Click.mp3",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Minimal_Sub_Pop_Click_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:42:26.646Z",
+    "github_asset_ids": [
+      813320463,
+      813320507
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Ui_Modern_Smooth_Fade_Out.mp3",
     "name": "Ui Modern Smooth Fade Out",
     "category": "SFX",
