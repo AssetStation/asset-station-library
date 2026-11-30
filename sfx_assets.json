@@ -4284,6 +4284,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Transform_Bright_Pulse_Swell.wav",
+    "name": "Transform Bright Pulse Swell",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Transform_Bright_Pulse_Swell.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Transform_Bright_Pulse_Swell_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T16:04:57.808Z",
+    "github_asset_ids": [
+      813402946,
+      813403003
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Trash_Dump.wav",
     "name": "Trash Dump",
     "category": "SFX",
