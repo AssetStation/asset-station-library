@@ -1097,6 +1097,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Word_Bounce_Slide_Right.ffx",
+    "name": "Word Bounce Slide Right",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Word_Bounce_Slide_Right.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Word_Bounce_Slide_Right.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Word_Bounce_Slide_Right_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:21:38.881Z",
+    "github_asset_ids": [
+      812777360,
+      812777409,
+      812777456
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Word_by_Word.ffx",
     "name": "Word by Word",
     "category": "FFX-Text",
