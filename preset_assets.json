@@ -679,6 +679,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Slide_Down_Per_Line.ffx",
+    "name": "Slide Down Per Line",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Slide_Down_Per_Line.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Slide_Down_Per_Line.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Slide_Down_Per_Line_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:15:02.602Z",
+    "github_asset_ids": [
+      812754883,
+      812754955,
+      812755088
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Slide_Left.ffx",
     "name": "Slide Left",
     "category": "FFX-Text",
