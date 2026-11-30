@@ -247,6 +247,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-FFX_Random_Character_Reveal.ffx",
+    "name": "Random Character Reveal",
+    "category": "QuickSub-FFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Random_Character_Reveal.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Random_Character_Reveal.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Random_Character_Reveal_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T16:57:07.499Z",
+    "github_asset_ids": [
+      813590661,
+      813590697,
+      813590731
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-FFX_Random_Scale_Down.ffx",
     "name": "Random Scale Down",
     "category": "QuickSub-FFX",
