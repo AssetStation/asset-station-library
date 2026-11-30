@@ -1343,6 +1343,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Foley_Marker_Pen_Checkmark.mp3",
+    "name": "Foley Marker Pen Checkmark",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Foley_Marker_Pen_Checkmark.mp3",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Foley_Marker_Pen_Checkmark_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:45:51.111Z",
+    "github_asset_ids": [
+      813334107,
+      813334160
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Foley_Marker_Pen_Drawing_Circle.mp3",
     "name": "Foley Marker Pen Drawing Circle",
     "category": "SFX",
