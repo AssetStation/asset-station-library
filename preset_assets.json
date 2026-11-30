@@ -793,6 +793,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Track_Out_Per_Word.ffx",
+    "name": "Track Out Per Word",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Track_Out_Per_Word.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Track_Out_Per_Word.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Track_Out_Per_Word_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:18:53.075Z",
+    "github_asset_ids": [
+      812768651,
+      812768707,
+      812768743
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Type_IN_Right.ffx",
     "name": "Type IN Right",
     "category": "FFX-Text",
