@@ -2652,6 +2652,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Music_Slowdown_Tape_Stop_Alt.wav",
+    "name": "Music Slowdown Tape Stop Alt",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Music_Slowdown_Tape_Stop_Alt.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Music_Slowdown_Tape_Stop_Alt_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:58:05.895Z",
+    "github_asset_ids": [
+      813377681,
+      813377741
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Normal_Pop.wav",
     "name": "Normal Pop",
     "category": "SFX",
