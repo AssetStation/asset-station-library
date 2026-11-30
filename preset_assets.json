@@ -470,6 +470,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Random_Character_Reveal.ffx",
+    "name": "Random Character Reveal",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Random_Character_Reveal.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Random_Character_Reveal.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Random_Character_Reveal_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:03:42.244Z",
+    "github_asset_ids": [
+      812714924,
+      812714997,
+      812715053
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Random_Scale_Down.ffx",
     "name": "Random Scale Down",
     "category": "FFX-Text",
