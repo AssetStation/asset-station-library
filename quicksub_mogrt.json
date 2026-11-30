@@ -188,5 +188,24 @@
     "width": 1920,
     "height": 1080,
     "resolution": "1920x1080"
+  },
+  {
+    "id": "QuickSub-Mogrt_Typewriter_Blur_In_Styled_Text.mogrt",
+    "name": "Typewriter Blur In Styled Text",
+    "category": "QuickSub-Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Typewriter_Blur_In_Styled_Text.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Typewriter_Blur_In_Styled_Text.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Typewriter_Blur_In_Styled_Text_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T08:39:27.226Z",
+    "github_asset_ids": [
+      811842890,
+      811842951,
+      811843057
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
   }
 ]
