@@ -1326,6 +1326,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Foley_Keyboard_Typing_Rapid_Clack.mp3",
+    "name": "Foley Keyboard Typing Rapid Clack",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Foley_Keyboard_Typing_Rapid_Clack.mp3",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Foley_Keyboard_Typing_Rapid_Clack_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:45:44.717Z",
+    "github_asset_ids": [
+      813333737,
+      813333795
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Foley_Marker_Pen_Drawing_Circle.mp3",
     "name": "Foley Marker Pen Drawing Circle",
     "category": "SFX",
