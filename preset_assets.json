@@ -888,6 +888,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Twisted_UP_Per_Line.ffx",
+    "name": "Twisted UP Per Line",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Twisted_UP_Per_Line.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Twisted_UP_Per_Line.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Twisted_UP_Per_Line_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:20:14.633Z",
+    "github_asset_ids": [
+      812772747,
+      812772775,
+      812772829
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Type_IN_Right.ffx",
     "name": "Type IN Right",
     "category": "FFX-Text",
