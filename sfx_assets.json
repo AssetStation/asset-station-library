@@ -3604,6 +3604,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Ui_Menu_Button_Percussive_Tap.mp3",
+    "name": "Ui Menu Button Percussive Tap",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Menu_Button_Percussive_Tap.mp3",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Menu_Button_Percussive_Tap_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:42:46.289Z",
+    "github_asset_ids": [
+      813321780,
+      813321823
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Ui_Minimal_Sub_Pop_Click.mp3",
     "name": "Ui Minimal Sub Pop Click",
     "category": "SFX",
