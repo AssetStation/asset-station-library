@@ -570,6 +570,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-FFX_Twisted_Bounce_UP_Per_Character.ffx",
+    "name": "Twisted Bounce UP Per Character",
+    "category": "QuickSub-FFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Twisted_Bounce_UP_Per_Character.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Twisted_Bounce_UP_Per_Character.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Twisted_Bounce_UP_Per_Character_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T17:06:06.770Z",
+    "github_asset_ids": [
+      813622862,
+      813622949,
+      813623101
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-FFX_Typewriter_Blur_In_Styled_Text.ffx",
     "name": "Typewriter Blur In Styled Text",
     "category": "QuickSub-FFX",
