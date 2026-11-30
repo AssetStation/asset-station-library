@@ -95,6 +95,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Bounce_Down.ffx",
+    "name": "Bounce Down",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Bounce_Down.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Bounce_Down.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Bounce_Down_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:06:11.264Z",
+    "github_asset_ids": [
+      812724128,
+      812724176,
+      812724231
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Bounce_IN_Character.ffx",
     "name": "Bounce IN Character",
     "category": "FFX-Text",
