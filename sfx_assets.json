@@ -2295,6 +2295,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Glitch_Sparkle_High_Swell.wav",
+    "name": "Glitch Sparkle High Swell",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Glitch_Sparkle_High_Swell.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Glitch_Sparkle_High_Swell_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T16:10:22.753Z",
+    "github_asset_ids": [
+      813422009,
+      813422085
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Granular_Bright_Evolving_Long.wav",
     "name": "Granular Bright Evolving Long",
     "category": "SFX",
