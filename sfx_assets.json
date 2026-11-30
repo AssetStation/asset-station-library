@@ -3536,6 +3536,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Ui_Approve_Soft_Positive_Ding.wav",
+    "name": "Ui Approve Soft Positive Ding",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Approve_Soft_Positive_Ding.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Approve_Soft_Positive_Ding_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:49:01.261Z",
+    "github_asset_ids": [
+      813345932,
+      813345982
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Ui_BackSpace.wav",
     "name": "Ui BackSpace",
     "category": "SFX",
