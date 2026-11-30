@@ -204,6 +204,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Boop_Sub_Bass_Pulse.mp3",
+    "name": "Boop Sub Bass Pulse",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Boop_Sub_Bass_Pulse.mp3",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Boop_Sub_Bass_Pulse_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T16:13:22.975Z",
+    "github_asset_ids": [
+      813433447,
+      813433540
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Bright_Chime.wav",
     "name": "Bright Chime",
     "category": "SFX",
