@@ -133,6 +133,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Bounce_IN_Right.ffx",
+    "name": "Bounce IN Right",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Bounce_IN_Right.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Bounce_IN_Right.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Bounce_IN_Right_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:03:35.283Z",
+    "github_asset_ids": [
+      812714451,
+      812714492,
+      812714569
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Bounce_Scale_IN_Right.ffx",
     "name": "Bounce Scale IN Right",
     "category": "FFX-Text",
