@@ -684,6 +684,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-FFX_Wave_Bounce_UP.ffx",
+    "name": "Wave Bounce UP",
+    "category": "QuickSub-FFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Wave_Bounce_UP.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Wave_Bounce_UP.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Wave_Bounce_UP_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T17:07:20.152Z",
+    "github_asset_ids": [
+      813627604,
+      813627666,
+      813627717
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-FFX_White_Text.ffx",
     "name": "White Text",
     "category": "QuickSub-FFX",
