@@ -3587,6 +3587,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Ui_Pack_Bright_Hollow_Click.mp3",
+    "name": "Ui Pack Bright Hollow Click",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Pack_Bright_Hollow_Click.mp3",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Pack_Bright_Hollow_Click_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:40:53.821Z",
+    "github_asset_ids": [
+      813313781,
+      813313887
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Ui_Pack_Bright_Percussive_Ping.mp3",
     "name": "Ui Pack Bright Percussive Ping",
     "category": "SFX",
