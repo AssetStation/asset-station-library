@@ -4080,6 +4080,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Splash_Bright_Swell_Soft.wav",
+    "name": "Splash Bright Swell Soft",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Splash_Bright_Swell_Soft.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Splash_Bright_Swell_Soft_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T16:07:48.779Z",
+    "github_asset_ids": [
+      813413022,
+      813413100
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Splash_Rising_Fizzy_Build.wav",
     "name": "Splash Rising Fizzy Build",
     "category": "SFX",
