@@ -302,5 +302,24 @@
     "width": 1920,
     "height": 1080,
     "resolution": "1920x1080"
+  },
+  {
+    "id": "QuickSub-Mogrt_Yellow_Shine_Text.mogrt",
+    "name": "Yellow Shine Text",
+    "category": "QuickSub-Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Yellow_Shine_Text.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Yellow_Shine_Text.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Yellow_Shine_Text_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T08:45:02.712Z",
+    "github_asset_ids": [
+      811863535,
+      811863579,
+      811863657
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
   }
 ]
