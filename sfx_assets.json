@@ -816,6 +816,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Coin_Spin_Metallic_Shimmer_Alt.wav",
+    "name": "Coin Spin Metallic Shimmer Alt",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Coin_Spin_Metallic_Shimmer_Alt.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Coin_Spin_Metallic_Shimmer_Alt_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:57:42.944Z",
+    "github_asset_ids": [
+      813376536,
+      813376580
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Computer_Beeps_-_Negative_Bleep.wav",
     "name": "Computer Beeps - Negative Bleep",
     "category": "SFX",
