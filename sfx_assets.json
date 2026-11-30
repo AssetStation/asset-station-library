@@ -3791,6 +3791,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Ui_Correct_Chime_Warm_Resolve.wav",
+    "name": "Ui Correct Chime Warm Resolve",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Correct_Chime_Warm_Resolve.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Correct_Chime_Warm_Resolve_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:51:06.737Z",
+    "github_asset_ids": [
+      813353173,
+      813353279
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Ui_Correct_Harp_Bright_Chime.wav",
     "name": "Ui Correct Harp Bright Chime",
     "category": "SFX",
