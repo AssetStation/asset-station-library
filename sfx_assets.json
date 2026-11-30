@@ -5967,6 +5967,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Ui_Select_Rising_Tone.wav",
+    "name": "Ui Select Rising Tone",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Select_Rising_Tone.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Select_Rising_Tone_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T16:07:28.140Z",
+    "github_asset_ids": [
+      813411956,
+      813411988
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Ui_Select_Tonal_Chime_Fall.wav",
     "name": "Ui Select Tonal Chime Fall",
     "category": "SFX",
