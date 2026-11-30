@@ -952,6 +952,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Digital_Text_Short_Keystroke.wav",
+    "name": "Digital Text Short Keystroke",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Digital_Text_Short_Keystroke.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Digital_Text_Short_Keystroke_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:43:29.401Z",
+    "github_asset_ids": [
+      813324481,
+      813324507
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_ding.mp3",
     "name": "ding",
     "category": "SFX",
