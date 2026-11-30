@@ -589,6 +589,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-FFX_Typewriter_Reveal.ffx",
+    "name": "Typewriter Reveal",
+    "category": "QuickSub-FFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Typewriter_Reveal.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Typewriter_Reveal.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Typewriter_Reveal_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T17:05:56.596Z",
+    "github_asset_ids": [
+      813622474,
+      813622522,
+      813622547
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-FFX_White_Text.ffx",
     "name": "White Text",
     "category": "QuickSub-FFX",
