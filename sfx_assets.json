@@ -4233,6 +4233,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Ui_Popup_Window_Soft_Chime.wav",
+    "name": "Ui Popup Window Soft Chime",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Popup_Window_Soft_Chime.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Popup_Window_Soft_Chime_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:46:06.829Z",
+    "github_asset_ids": [
+      813334852,
+      813334964
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_UI_Premium_Open.wav",
     "name": "UI Premium Open",
     "category": "SFX",
