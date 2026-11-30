@@ -76,6 +76,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Blur_Scale_Down.ffx",
+    "name": "Blur Scale Down",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Blur_Scale_Down.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Blur_Scale_Down.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Blur_Scale_Down_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:03:25.634Z",
+    "github_asset_ids": [
+      812713837,
+      812713876,
+      812713912
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Bounce_IN_Character.ffx",
     "name": "Bounce IN Character",
     "category": "FFX-Text",
