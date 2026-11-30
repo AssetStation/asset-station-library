@@ -190,6 +190,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-Mogrt_Smooth_Cross.mogrt",
+    "name": "Smooth Cross",
+    "category": "QuickSub-Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Smooth_Cross.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Smooth_Cross.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Smooth_Cross_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T08:39:35.386Z",
+    "github_asset_ids": [
+      811843400,
+      811843447,
+      811843541
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-Mogrt_Typewriter_Blur_In_Styled_Text.mogrt",
     "name": "Typewriter Blur In Styled Text",
     "category": "QuickSub-Mogrt",
