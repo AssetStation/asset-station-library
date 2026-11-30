@@ -1989,6 +1989,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Impact_Heavy_Crushed_Slowdown.wav",
+    "name": "Impact Heavy Crushed Slowdown",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Impact_Heavy_Crushed_Slowdown.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Impact_Heavy_Crushed_Slowdown_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:52:56.401Z",
+    "github_asset_ids": [
+      813359594,
+      813359681
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_impact_sound_effect_308750.mp3",
     "name": "impact sound effect 308750",
     "category": "SFX",
