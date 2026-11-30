@@ -698,6 +698,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Smooth_Slide_In_Right.ffx",
+    "name": "Smooth Slide In Right",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Smooth_Slide_In_Right.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Smooth_Slide_In_Right.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Smooth_Slide_In_Right_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:14:46.932Z",
+    "github_asset_ids": [
+      812754030,
+      812754065,
+      812754112
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Super_Smooth.ffx",
     "name": "Super Smooth",
     "category": "FFX-Text",
