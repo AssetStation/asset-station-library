@@ -2312,6 +2312,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Glitch_Shimmer_Ultra_High.wav",
+    "name": "Glitch Shimmer Ultra High",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Glitch_Shimmer_Ultra_High.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Glitch_Shimmer_Ultra_High_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T16:11:18.514Z",
+    "github_asset_ids": [
+      813426109,
+      813426164
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Glitch_Sparkle_High_Swell.wav",
     "name": "Glitch Sparkle High Swell",
     "category": "SFX",
