@@ -93,5 +93,24 @@
     "width": 1920,
     "height": 1080,
     "resolution": "1920x1080"
+  },
+  {
+    "id": "QuickSub-Mogrt_Sliding_Text.mogrt",
+    "name": "Sliding Text",
+    "category": "QuickSub-Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Sliding_Text.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Sliding_Text.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Sliding_Text_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T08:28:45.958Z",
+    "github_asset_ids": [
+      811805510,
+      811805589,
+      811805647
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
   }
 ]
