@@ -51,6 +51,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Ambience_Nature_Bright_Texture.wav",
+    "name": "Ambience Nature Bright Texture",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ambience_Nature_Bright_Texture.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ambience_Nature_Bright_Texture_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T16:03:57.591Z",
+    "github_asset_ids": [
+      813399292,
+      813399377
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Ambience_Wind_Soft_Organic_Loop.mp3",
     "name": "Ambience Wind Soft Organic Loop",
     "category": "SFX",
