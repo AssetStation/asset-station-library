@@ -408,6 +408,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Cartoon_Bite_Chomp_Bite.wav",
+    "name": "Cartoon Bite Chomp Bite",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Cartoon_Bite_Chomp_Bite.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Cartoon_Bite_Chomp_Bite_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:53:19.941Z",
+    "github_asset_ids": [
+      813361109,
+      813361181
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Cartoon_Clock_Ticking_Spring.wav",
     "name": "Cartoon Clock Ticking Spring",
     "category": "SFX",
