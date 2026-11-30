@@ -1021,6 +1021,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Typewriter_Reveal.ffx",
+    "name": "Typewriter Reveal",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Typewriter_Reveal.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Typewriter_Reveal.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Typewriter_Reveal_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:21:45.780Z",
+    "github_asset_ids": [
+      812777742,
+      812777772,
+      812777817
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Warp_Bounce_1.ffx",
     "name": "Warp Bounce 1",
     "category": "FFX-Text",
