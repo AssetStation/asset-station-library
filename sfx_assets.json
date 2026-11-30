@@ -459,6 +459,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Cartoon_Boing_Wobbly_Bounce.wav",
+    "name": "Cartoon Boing Wobbly Bounce",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Cartoon_Boing_Wobbly_Bounce.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Cartoon_Boing_Wobbly_Bounce_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:53:47.119Z",
+    "github_asset_ids": [
+      813362989,
+      813363027
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Cartoon_Bonk_Wooden_Impact.wav",
     "name": "Cartoon Bonk Wooden Impact",
     "category": "SFX",
