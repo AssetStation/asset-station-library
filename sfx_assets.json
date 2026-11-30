@@ -1564,6 +1564,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Game_Bubble_Pop_Digital_Ping.wav",
+    "name": "Game Bubble Pop Digital Ping",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Game_Bubble_Pop_Digital_Ping.wav",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Game_Bubble_Pop_Digital_Ping_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:45:10.956Z",
+    "github_asset_ids": [
+      813331320,
+      813331391
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Game_Candy_Bubble_Stream.wav",
     "name": "Game Candy Bubble Stream",
     "category": "SFX",
