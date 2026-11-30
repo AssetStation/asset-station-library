@@ -2176,6 +2176,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Radio_Transmission_Beep_Roger.mp3",
+    "name": "Radio Transmission Beep Roger",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Radio_Transmission_Beep_Roger.mp3",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Radio_Transmission_Beep_Roger_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:38:50.526Z",
+    "github_asset_ids": [
+      813304302,
+      813304384
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_rapid_wind.mp3",
     "name": "rapid wind",
     "category": "SFX",
