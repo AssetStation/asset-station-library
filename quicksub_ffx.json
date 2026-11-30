@@ -380,6 +380,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-FFX_Slide_Down_Per_Character.ffx",
+    "name": "Slide Down Per Character",
+    "category": "QuickSub-FFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Slide_Down_Per_Character.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Slide_Down_Per_Character.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-FFX_Slide_Down_Per_Character_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T16:59:41.834Z",
+    "github_asset_ids": [
+      813599269,
+      813599304,
+      813599340
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-FFX_Smooth_Slide_In_Right.ffx",
     "name": "Smooth Slide In Right",
     "category": "QuickSub-FFX",
