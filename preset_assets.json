@@ -1059,6 +1059,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Wave_Bounce_UP.ffx",
+    "name": "Wave Bounce UP",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Wave_Bounce_UP.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Wave_Bounce_UP.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/FFX-Text_Wave_Bounce_UP_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T13:21:53.467Z",
+    "github_asset_ids": [
+      812778106,
+      812778154,
+      812778198
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Wave_IN_Left_to_Right.ffx",
     "name": "Wave IN Left to Right",
     "category": "FFX-Text",
