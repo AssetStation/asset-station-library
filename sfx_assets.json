@@ -3791,6 +3791,23 @@
     "resolution": "320x180"
   },
   {
+    "id": "SFX_Ui_Sound_Mute_Switch_Off.mp3",
+    "name": "Ui Sound Mute Switch Off",
+    "category": "SFX",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Sound_Mute_Switch_Off.mp3",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/SFX_Ui_Sound_Mute_Switch_Off_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-11-30T15:41:05.846Z",
+    "github_asset_ids": [
+      813314706,
+      813314741
+    ],
+    "width": 320,
+    "height": 180,
+    "resolution": "320x180"
+  },
+  {
     "id": "SFX_Ui_stretch.wav",
     "name": "Ui stretch",
     "category": "SFX",
