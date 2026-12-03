@@ -513,6 +513,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Comp_Minimal_Caption.zip",
+    "name": "Minimal Caption",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Minimal_Caption.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Minimal_Caption.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Minimal_Caption_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T20:07:56.240Z",
+    "github_asset_ids": [
+      828833420,
+      828833477,
+      828833525
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Parametric_Elements_Text_1.zip",
     "name": "Parametric Elements Text 1",
     "category": "Comp",
