@@ -95,6 +95,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Comp_Bounce_Text_Animation_11.zip",
+    "name": "Bounce Text Animation 11",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Animation_11.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Animation_11.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Animation_11_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T19:58:01.628Z",
+    "github_asset_ids": [
+      828797235,
+      828797323,
+      828797465
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Devin_Jatho_Style.zip",
     "name": "Devin Jatho Style",
     "category": "Comp",
