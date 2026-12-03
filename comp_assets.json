@@ -418,6 +418,25 @@
     "resolution": "1280x720"
   },
   {
+    "id": "Comp_Glowing_Text_2.zip",
+    "name": "Glowing Text 2",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Glowing_Text_2.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Glowing_Text_2.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Glowing_Text_2_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T20:07:17.094Z",
+    "github_asset_ids": [
+      828830507,
+      828830581,
+      828830745
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Green_Sliding_Text.zip",
     "name": "Green Sliding Text",
     "category": "Comp",
