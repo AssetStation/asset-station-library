@@ -1151,6 +1151,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Saas_Style_animated_text.mogrt",
+    "name": "Saas Style animated text",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Saas_Style_animated_text.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Saas_Style_animated_text.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Saas_Style_animated_text_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:49:15.094Z",
+    "github_asset_ids": [
+      827862557,
+      827862734,
+      827862879
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Shadow_Text.mogrt",
     "name": "Shadow Text",
     "category": "Mogrt",
