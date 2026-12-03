@@ -1170,6 +1170,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Radiation_Text.mogrt",
+    "name": "Radiation Text",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Radiation_Text.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Radiation_Text.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Radiation_Text_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:50:08.883Z",
+    "github_asset_ids": [
+      827866325,
+      827866385,
+      827866463
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Round_Line.mogrt",
     "name": "Round Line",
     "category": "Mogrt",
