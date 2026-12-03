@@ -76,6 +76,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Apple_Style_Text_1.mogrt",
+    "name": "Apple Style Text 1",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Apple_Style_Text_1.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Apple_Style_Text_1.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Apple_Style_Text_1_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:31:15.673Z",
+    "github_asset_ids": [
+      827792559,
+      827792626,
+      827792692
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Blue_Shiny_Text.mogrt",
     "name": "Blue Shiny Text",
     "category": "Mogrt",
