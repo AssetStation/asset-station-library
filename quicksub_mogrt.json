@@ -171,6 +171,25 @@
     "resolution": "1280x720"
   },
   {
+    "id": "QuickSub-Mogrt_Radiation_Text.mogrt",
+    "name": "Radiation Text",
+    "category": "QuickSub-Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Radiation_Text.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Radiation_Text.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Radiation_Text_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T18:12:32.183Z",
+    "github_asset_ids": [
+      828421237,
+      828421293,
+      828421372
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-Mogrt_Shadow_Text.mogrt",
     "name": "Shadow Text",
     "category": "QuickSub-Mogrt",
