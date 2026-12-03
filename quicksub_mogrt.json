@@ -209,6 +209,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-Mogrt_Silver_text.mogrt",
+    "name": "Silver text",
+    "category": "QuickSub-Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Silver_text.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Silver_text.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Silver_text_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T18:12:41.134Z",
+    "github_asset_ids": [
+      828421700,
+      828421752,
+      828421833
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-Mogrt_Sliding_Text.mogrt",
     "name": "Sliding Text",
     "category": "QuickSub-Mogrt",
