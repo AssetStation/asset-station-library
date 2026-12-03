@@ -589,6 +589,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Comp_Radiation_Text.zip",
+    "name": "Radiation Text",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Radiation_Text.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Radiation_Text.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Radiation_Text_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T20:08:05.345Z",
+    "github_asset_ids": [
+      828833867,
+      828833952,
+      828834118
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Silver_text.zip",
     "name": "Silver text",
     "category": "Comp",
