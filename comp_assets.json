@@ -684,6 +684,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Comp_Devin_Jatho_Text_Preset_-_5.zip",
+    "name": "Devin Jatho Text Preset - 5",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Devin_Jatho_Text_Preset_-_5.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Devin_Jatho_Text_Preset_-_5.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Devin_Jatho_Text_Preset_-_5_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T20:14:30.276Z",
+    "github_asset_ids": [
+      828857376,
+      828857480,
+      828857604
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Glowing_Blocky_Wave_Animation.zip",
     "name": "Glowing Blocky Wave Animation",
     "category": "Comp",
