@@ -114,6 +114,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Blue_Text_Clean.mogrt",
+    "name": "Blue Text Clean",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Blue_Text_Clean.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Blue_Text_Clean.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Blue_Text_Clean_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:31:23.864Z",
+    "github_asset_ids": [
+      827793124,
+      827793188,
+      827793260
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Blur_Reveal.mogrt",
     "name": "Blur Reveal",
     "category": "Mogrt",
