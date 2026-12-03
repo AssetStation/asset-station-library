@@ -38,6 +38,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Comp_Blur_Text_Effect_3.zip",
+    "name": "Blur Text Effect 3",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Blur_Text_Effect_3.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Blur_Text_Effect_3.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Blur_Text_Effect_3_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T20:01:36.102Z",
+    "github_asset_ids": [
+      828809265,
+      828809333,
+      828809546
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Blur_Text_Effect_5.zip",
     "name": "Blur Text Effect 5",
     "category": "Comp",
