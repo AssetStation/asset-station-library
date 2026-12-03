@@ -475,6 +475,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Bounce_Text_Animation_12.mogrt",
+    "name": "Bounce Text Animation 12",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Bounce_Text_Animation_12.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Bounce_Text_Animation_12.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Bounce_Text_Animation_12_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:40:28.162Z",
+    "github_asset_ids": [
+      827829541,
+      827829671,
+      827829904
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Bounce_Text_Mogrt_-_4.mogrt",
     "name": "Bounce Text Mogrt - 4",
     "category": "Mogrt",
