@@ -1265,6 +1265,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Silver_text.mogrt",
+    "name": "Silver text",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Silver_text.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Silver_text.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Silver_text_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:51:05.076Z",
+    "github_asset_ids": [
+      827869762,
+      827869832,
+      827869907
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Slide_Up_1.mogrt",
     "name": "Slide Up 1",
     "category": "Mogrt",
