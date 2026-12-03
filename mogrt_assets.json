@@ -1,5 +1,24 @@
 [
   {
+    "id": "Mogrt_3D_Elements_Text_1.mogrt",
+    "name": "3D Elements Text 1",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_3D_Elements_Text_1.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_3D_Elements_Text_1.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_3D_Elements_Text_1_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T14:57:12.565Z",
+    "github_asset_ids": [
+      827660527,
+      827660799,
+      827660937
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Blue_Shiny_Text.mogrt",
     "name": "Blue Shiny Text",
     "category": "Mogrt",
