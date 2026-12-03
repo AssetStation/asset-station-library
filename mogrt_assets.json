@@ -969,6 +969,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Glowing_Text_2.mogrt",
+    "name": "Glowing Text 2",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Glowing_Text_2.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Glowing_Text_2.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Glowing_Text_2_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:47:57.506Z",
+    "github_asset_ids": [
+      827858045,
+      827858223,
+      827858344
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Glowing_Text_3.mogrt",
     "name": "Glowing Text 3",
     "category": "Mogrt",
