@@ -456,6 +456,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Comp_Silver_text.zip",
+    "name": "Silver text",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Silver_text.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Silver_text.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Silver_text_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T20:06:36.115Z",
+    "github_asset_ids": [
+      828827701,
+      828827775,
+      828827848
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Sliding_Right_To_Left.zip",
     "name": "Sliding Right To Left",
     "category": "Comp",
