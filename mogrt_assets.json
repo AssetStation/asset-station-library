@@ -627,6 +627,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Bounce_Text_Mogrt_-_8.mogrt",
+    "name": "Bounce Text Mogrt - 8",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Bounce_Text_Mogrt_-_8.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Bounce_Text_Mogrt_-_8.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Bounce_Text_Mogrt_-_8_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:42:32.835Z",
+    "github_asset_ids": [
+      827837031,
+      827837121,
+      827837163
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Bounce_Text_Mogrt_-_9.mogrt",
     "name": "Bounce Text Mogrt - 9",
     "category": "Mogrt",
