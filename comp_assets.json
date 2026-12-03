@@ -76,6 +76,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Comp_Bounce_Text_Animation_03.zip",
+    "name": "Bounce Text Animation 03",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Animation_03.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Animation_03.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Animation_03_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T19:58:59.323Z",
+    "github_asset_ids": [
+      828800533,
+      828800591,
+      828800639
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Bounce_Text_Animation_04.zip",
     "name": "Bounce Text Animation 04",
     "category": "Comp",
