@@ -1,5 +1,24 @@
 [
   {
+    "id": "Comp_Blur_Text_Effect_5.zip",
+    "name": "Blur Text Effect 5",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Blur_Text_Effect_5.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Blur_Text_Effect_5.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Blur_Text_Effect_5_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T19:58:27.503Z",
+    "github_asset_ids": [
+      828798477,
+      828798501,
+      828798670
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Bounce_Text.zip",
     "name": "Bounce Text",
     "category": "Comp",
