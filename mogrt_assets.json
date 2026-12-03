@@ -1132,6 +1132,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Minimal_Caption.mogrt",
+    "name": "Minimal Caption",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Minimal_Caption.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Minimal_Caption.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Minimal_Caption_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:50:00.081Z",
+    "github_asset_ids": [
+      827865681,
+      827865731,
+      827865782
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Premium_Ruby_Text.mogrt",
     "name": "Premium Ruby Text",
     "category": "Mogrt",
