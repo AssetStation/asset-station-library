@@ -380,6 +380,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Comp_Bounce_Text_Mogrt_-_10.zip",
+    "name": "Bounce Text Mogrt - 10",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Mogrt_-_10.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Mogrt_-_10.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Mogrt_-_10_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T20:10:39.565Z",
+    "github_asset_ids": [
+      828842815,
+      828842922,
+      828843090
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Devin_Jatho_Style.zip",
     "name": "Devin Jatho Style",
     "category": "Comp",
