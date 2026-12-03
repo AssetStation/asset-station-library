@@ -19,6 +19,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "QuickSub-Mogrt_Blue_Text_Clean.mogrt",
+    "name": "Blue Text Clean",
+    "category": "QuickSub-Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Blue_Text_Clean.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Blue_Text_Clean.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/QuickSub-Mogrt_Blue_Text_Clean_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T18:12:23.396Z",
+    "github_asset_ids": [
+      828420526,
+      828420641,
+      828420828
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "QuickSub-Mogrt_Bounce_Text.mogrt",
     "name": "Bounce Text",
     "category": "QuickSub-Mogrt",
