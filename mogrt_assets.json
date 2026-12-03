@@ -38,6 +38,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Animated_Iphone_Mogrt.mogrt",
+    "name": "Animated Iphone Mogrt",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Animated_Iphone_Mogrt.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Animated_Iphone_Mogrt.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Animated_Iphone_Mogrt_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:30:52.642Z",
+    "github_asset_ids": [
+      827790953,
+      827791190,
+      827791389
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Blue_Shiny_Text.mogrt",
     "name": "Blue Shiny Text",
     "category": "Mogrt",
