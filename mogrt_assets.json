@@ -817,6 +817,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Devin_Jatho_Text_Preset_-_3.mogrt",
+    "name": "Devin Jatho Text Preset - 3",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Devin_Jatho_Text_Preset_-_3.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Devin_Jatho_Text_Preset_-_3.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Devin_Jatho_Text_Preset_-_3_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:44:33.601Z",
+    "github_asset_ids": [
+      827844783,
+      827844845,
+      827844911
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Devin_Jatho_Text_Preset_-_4.mogrt",
     "name": "Devin Jatho Text Preset - 4",
     "category": "Mogrt",
