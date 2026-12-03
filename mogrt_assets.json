@@ -228,6 +228,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Blur_Text_Effect_5.mogrt",
+    "name": "Blur Text Effect 5",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Blur_Text_Effect_5.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Blur_Text_Effect_5.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Blur_Text_Effect_5_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:33:20.320Z",
+    "github_asset_ids": [
+      827800759,
+      827800855,
+      827800954
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Bounce_Text.mogrt",
     "name": "Bounce Text",
     "category": "Mogrt",
