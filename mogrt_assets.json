@@ -874,6 +874,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Mogrt_Devin_Jatho_Text_Preset_-_6.mogrt",
+    "name": "Devin Jatho Text Preset - 6",
+    "category": "Mogrt",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Devin_Jatho_Text_Preset_-_6.mogrt",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Devin_Jatho_Text_Preset_-_6.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_2/Mogrt_Devin_Jatho_Text_Preset_-_6_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T15:47:31.211Z",
+    "github_asset_ids": [
+      827856604,
+      827856653,
+      827856717
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Mogrt_Flicker_Glowing_Text.mogrt",
     "name": "Flicker Glowing Text",
     "category": "Mogrt",
