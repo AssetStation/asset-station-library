@@ -380,6 +380,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Comp_Bounce_Text_Mogrt_-_1.zip",
+    "name": "Bounce Text Mogrt - 1",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Mogrt_-_1.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Mogrt_-_1.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Bounce_Text_Mogrt_-_1_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-03T20:10:51.351Z",
+    "github_asset_ids": [
+      828843574,
+      828843616,
+      828843820
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Bounce_Text_Mogrt_-_10.zip",
     "name": "Bounce Text Mogrt - 10",
     "category": "Comp",
