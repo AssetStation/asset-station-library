@@ -76,6 +76,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Blur_Reveal.ffx",
+    "name": "Blur Reveal",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Blur_Reveal.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Blur_Reveal.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Blur_Reveal_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-04T10:30:30.577Z",
+    "github_asset_ids": [
+      831646736,
+      831646787,
+      831646923
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Blur_Scale_Down.ffx",
     "name": "Blur Scale Down",
     "category": "FFX-Text",
