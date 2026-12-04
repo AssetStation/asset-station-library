@@ -969,6 +969,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Comp_Round_Line.zip",
+    "name": "Round Line",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Round_Line.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Round_Line.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Round_Line_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-04T10:30:40.188Z",
+    "github_asset_ids": [
+      831647547,
+      831647621,
+      831647673
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Saas_Style_animated_text.zip",
     "name": "Saas Style animated text",
     "category": "Comp",
