@@ -660,6 +660,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Shine.ffx",
+    "name": "Shine",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Shine.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Shine.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Shine_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-04T10:30:21.575Z",
+    "github_asset_ids": [
+      831646075,
+      831646153,
+      831646242
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Slide_Down_Per_Character.ffx",
     "name": "Slide Down Per Character",
     "category": "FFX-Text",
