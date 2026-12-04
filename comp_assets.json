@@ -893,25 +893,6 @@
     "resolution": "1920x1080"
   },
   {
-    "id": "Comp_Parametric_Elements_Text_2.zip",
-    "name": "Parametric Elements Text 2",
-    "category": "Comp",
-    "description": "",
-    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Parametric_Elements_Text_2.zip",
-    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Parametric_Elements_Text_2.mp4",
-    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Parametric_Elements_Text_2_thumb.jpg",
-    "source": "motionkit.",
-    "date": "2026-12-03T20:06:56.010Z",
-    "github_asset_ids": [
-      828828612,
-      828828713,
-      828828884
-    ],
-    "width": 1080,
-    "height": 1080,
-    "resolution": "1080x1080"
-  },
-  {
     "id": "Comp_Purple_Hero_Text.zip",
     "name": "Purple Hero Text",
     "category": "Comp",
