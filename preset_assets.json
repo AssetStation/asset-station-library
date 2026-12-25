@@ -1002,6 +1002,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Smooth_Blur_Bounce.ffx",
+    "name": "Smooth Blur Bounce",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Smooth_Blur_Bounce.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Smooth_Blur_Bounce.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Smooth_Blur_Bounce_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-25T09:39:14.509Z",
+    "github_asset_ids": [
+      939783501,
+      939783606,
+      939783761
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Smooth_Bounce_UP.ffx",
     "name": "Smooth Bounce UP",
     "category": "FFX-Text",
