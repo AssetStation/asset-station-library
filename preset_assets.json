@@ -19,6 +19,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_3D_Character_Flip_Reveal.ffx",
+    "name": "3D Character Flip Reveal",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_3D_Character_Flip_Reveal.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_3D_Character_Flip_Reveal.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_3D_Character_Flip_Reveal_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-25T09:36:53.831Z",
+    "github_asset_ids": [
+      939774022,
+      939774075,
+      939774184
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Apple_Fade_Bounce_UP.ffx",
     "name": "Apple Fade Bounce UP",
     "category": "FFX-Text",
