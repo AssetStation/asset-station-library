@@ -513,6 +513,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Character_Slide_Down.ffx",
+    "name": "Character Slide Down",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Character_Slide_Down.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Character_Slide_Down.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Character_Slide_Down_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-25T09:38:01.010Z",
+    "github_asset_ids": [
+      939778957,
+      939779027,
+      939779151
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Chracter_Attract_Cinematic.ffx",
     "name": "Chracter Attract Cinematic",
     "category": "FFX-Text",
