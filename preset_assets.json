@@ -831,6 +831,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Scale_Down_Blur_Reveal.ffx",
+    "name": "Scale Down Blur Reveal",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Scale_Down_Blur_Reveal.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Scale_Down_Blur_Reveal.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Scale_Down_Blur_Reveal_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-25T09:38:52.197Z",
+    "github_asset_ids": [
+      939782277,
+      939782314,
+      939782355
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Scale_Down_Per_Character.ffx",
     "name": "Scale Down Per Character",
     "category": "FFX-Text",
