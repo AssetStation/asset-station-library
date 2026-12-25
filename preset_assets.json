@@ -456,6 +456,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Character_Center_Reveal.ffx",
+    "name": "Character Center Reveal",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Character_Center_Reveal.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Character_Center_Reveal.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Character_Center_Reveal_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-25T09:37:42.206Z",
+    "github_asset_ids": [
+      939777691,
+      939777765,
+      939777897
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Character_Right.ffx",
     "name": "Character Right",
     "category": "FFX-Text",
