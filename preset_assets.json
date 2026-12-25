@@ -888,6 +888,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Scale_Rotation_Smooth_Bounce.ffx",
+    "name": "Scale Rotation Smooth Bounce",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Scale_Rotation_Smooth_Bounce.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Scale_Rotation_Smooth_Bounce.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Scale_Rotation_Smooth_Bounce_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-25T09:39:05.163Z",
+    "github_asset_ids": [
+      939782688,
+      939782730,
+      939783097
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Shine.ffx",
     "name": "Shine",
     "category": "FFX-Text",
