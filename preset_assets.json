@@ -1515,6 +1515,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Word_Bounce_Up.ffx",
+    "name": "Word Bounce Up",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Word_Bounce_Up.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Word_Bounce_Up.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Word_Bounce_Up_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-25T09:40:16.633Z",
+    "github_asset_ids": [
+      939788151,
+      939788242,
+      939788351
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Word_by_Word.ffx",
     "name": "Word by Word",
     "category": "FFX-Text",
