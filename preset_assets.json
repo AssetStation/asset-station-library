@@ -1040,6 +1040,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Smooth_Center_Character_Reveal.ffx",
+    "name": "Smooth Center Character Reveal",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Smooth_Center_Character_Reveal.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Smooth_Center_Character_Reveal.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Smooth_Center_Character_Reveal_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-25T09:39:23.895Z",
+    "github_asset_ids": [
+      939784263,
+      939784356,
+      939784474
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Smooth_Right_Character_Reveal.ffx",
     "name": "Smooth Right Character Reveal",
     "category": "FFX-Text",
