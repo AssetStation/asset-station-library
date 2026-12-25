@@ -565,6 +565,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Line_Bounce_Down.ffx",
+    "name": "Line Bounce Down",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Line_Bounce_Down.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Line_Bounce_Down.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Line_Bounce_Down_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-25T09:37:33.169Z",
+    "github_asset_ids": [
+      939777100,
+      939777172,
+      939777309
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Metallic_Text.ffx",
     "name": "Metallic Text",
     "category": "FFX-Text",
