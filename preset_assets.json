@@ -983,6 +983,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Smooth_Right_Character_Reveal.ffx",
+    "name": "Smooth Right Character Reveal",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Smooth_Right_Character_Reveal.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Smooth_Right_Character_Reveal.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Smooth_Right_Character_Reveal_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-25T09:38:44.391Z",
+    "github_asset_ids": [
+      939781747,
+      939781813,
+      939781955
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Smooth_Slide_In_Right.ffx",
     "name": "Smooth Slide In Right",
     "category": "FFX-Text",
