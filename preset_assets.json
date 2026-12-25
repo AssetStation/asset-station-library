@@ -1458,6 +1458,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "FFX-Text_Word_Blur_Scale_Down.ffx",
+    "name": "Word Blur Scale Down",
+    "category": "FFX-Text",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Word_Blur_Scale_Down.ffx",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Word_Blur_Scale_Down.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/FFX-Text_Word_Blur_Scale_Down_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-25T09:40:07.506Z",
+    "github_asset_ids": [
+      939787533,
+      939787614,
+      939787742
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "FFX-Text_Word_Bounce_Pop_IN.ffx",
     "name": "Word Bounce Pop IN",
     "category": "FFX-Text",
