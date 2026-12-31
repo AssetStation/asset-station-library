@@ -57,6 +57,25 @@
     "resolution": "1920x1080"
   },
   {
+    "id": "Comp_Apple_Style_Thermal_Gradient.zip",
+    "name": "Apple Style Thermal Gradient",
+    "category": "Comp",
+    "description": "",
+    "download_url": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Apple_Style_Thermal_Gradient.zip",
+    "preview_video": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Apple_Style_Thermal_Gradient.mp4",
+    "thumb": "https://github.com/AssetStation/asset-station-library/releases/download/storage_3/Comp_Apple_Style_Thermal_Gradient_thumb.jpg",
+    "source": "motionkit.",
+    "date": "2026-12-31T12:52:46.697Z",
+    "github_asset_ids": [
+      978051449,
+      978051503,
+      978051627
+    ],
+    "width": 1920,
+    "height": 1080,
+    "resolution": "1920x1080"
+  },
+  {
     "id": "Comp_Blue_Text_Clean.zip",
     "name": "Blue Text Clean",
     "category": "Comp",
